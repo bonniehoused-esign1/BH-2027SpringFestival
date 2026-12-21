@@ -468,6 +468,12 @@ a {
     width: min(calc(100% - 32px), var(--content-width));
   }
 
+  .scroll-unfurl {
+    width: 97%;
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
   .hero-banner {
     margin-bottom: clamp(24px, 3.5vw, 34px);
   }
@@ -580,8 +586,8 @@ a {
   }
 
   .scroll-unfurl {
-    width: 93%;
-    padding: 12px 20px;
+    width: 97%;
+    padding: 12px 10px;
   }
 
   .scroll-grid {
@@ -665,3 +671,6 @@ a {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+
